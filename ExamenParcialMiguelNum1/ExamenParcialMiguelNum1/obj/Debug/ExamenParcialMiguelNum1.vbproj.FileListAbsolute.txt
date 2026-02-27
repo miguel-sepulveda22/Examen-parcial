@@ -1,0 +1,12 @@
+C:\MIGUEL 24550\ExamenParcialMiguelNum1\ExamenParcialMiguelNum1\obj\Debug\ExamenParcialMiguelNum1.vbprojAssemblyReference.cache
+C:\MIGUEL 24550\ExamenParcialMiguelNum1\ExamenParcialMiguelNum1\obj\Debug\ExamenParcialMiguelNum1.Form1.resources
+C:\MIGUEL 24550\ExamenParcialMiguelNum1\ExamenParcialMiguelNum1\obj\Debug\ExamenParcialMiguelNum1.Resources.resources
+C:\MIGUEL 24550\ExamenParcialMiguelNum1\ExamenParcialMiguelNum1\obj\Debug\ExamenParcialMiguelNum1.vbproj.GenerateResource.cache
+C:\MIGUEL 24550\ExamenParcialMiguelNum1\ExamenParcialMiguelNum1\obj\Debug\ExamenParcialMiguelNum1.vbproj.CoreCompileInputs.cache
+C:\MIGUEL 24550\ExamenParcialMiguelNum1\ExamenParcialMiguelNum1\bin\Debug\ExamenParcialMiguelNum1.exe.config
+C:\MIGUEL 24550\ExamenParcialMiguelNum1\ExamenParcialMiguelNum1\bin\Debug\ExamenParcialMiguelNum1.exe
+C:\MIGUEL 24550\ExamenParcialMiguelNum1\ExamenParcialMiguelNum1\bin\Debug\ExamenParcialMiguelNum1.pdb
+C:\MIGUEL 24550\ExamenParcialMiguelNum1\ExamenParcialMiguelNum1\bin\Debug\ExamenParcialMiguelNum1.xml
+C:\MIGUEL 24550\ExamenParcialMiguelNum1\ExamenParcialMiguelNum1\obj\Debug\ExamenParcialMiguelNum1.exe
+C:\MIGUEL 24550\ExamenParcialMiguelNum1\ExamenParcialMiguelNum1\obj\Debug\ExamenParcialMiguelNum1.xml
+C:\MIGUEL 24550\ExamenParcialMiguelNum1\ExamenParcialMiguelNum1\obj\Debug\ExamenParcialMiguelNum1.pdb
